@@ -10,8 +10,8 @@ const manrope = Manrope({
 });
 
 export const metadata: Metadata = {
-  title: "Fjordsmaken Restaurant",
-  description: "Authentic Norwegian Cuisine",
+  title: "Mukhiya's Dhaba",
+  description: "Authentic Dhaba Experience in Dehradun",
 };
 
 export default function RootLayout({

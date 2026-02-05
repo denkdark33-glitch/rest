@@ -1150,7 +1150,7 @@ const ReviewsSection = () => {
       name: "Rahul Malhotra",
       date: "2 weeks ago",
       rating: 5,
-      text: "Hands down the best Butter Chicken in Dehradun. The vibe is amazing—rustic yet so clean. Perfect for family dinners.",
+      text: "Hands down the best Butter Paneer in Dehradun. The vibe is amazing—rustic yet so clean. Perfect for family dinners.",
       source: "Google Review",
     },
     {
